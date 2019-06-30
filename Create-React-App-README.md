@@ -1,4 +1,3 @@
-# Create React App
 
 This is the original README.md file created by Create React App. We've moved it here!
 
